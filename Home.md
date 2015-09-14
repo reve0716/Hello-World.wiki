@@ -35,13 +35,6 @@
     * [Group Administration](#group-administration)
  
 
-
-
-
-
-<p>
-<br>
-
 The quick search help feature assist users in performing a valid quick search. Each search is unique based on query type; you can perform a quick search by typing in the keyword followed by the key phrase (the descriptive text). Below are the different search formats for properly executing a search.
 <br> </p>
 ######Quick Search Syntax: &lt;keyword&gt;  &lt;key phrase&gt;
@@ -71,3 +64,7 @@ The quick search help feature assist users in performing a valid quick search. E
   <td>Weather</td> <TD>Displays a pointer on the map showing weather information for the zip code specified.</TD> <TD>weather &lt;zip code&gt;</TD> <TD>weather 60601</TD></ul>
     </tr>
 </table>
+
+<a href="#top">Back to top</a>
+
+
